@@ -3,21 +3,21 @@ layout: distill
 title: 'Multicollinearity: What It Is & Measures To Spot It'
 date: 2022-05-06 06:00:00
 description: 'Covariance and the Pearson correlation coefficient: How to spot multicollinearity between random variables.'
-tags: ['covariance','multicollinearity','pearson correlation coefficient','random variable','statistics']
+tags: ['covariance','multicollinearity','pearson-correlation-coefficient','random-variable','statistics']
 category: 'Statistics'
 comments: true
 ---
 
 ### Summary
 Two highly correlated distributions ($S1$, $S2$) are created
-from scratch.  A scatter plot of both distributions distributions is created,
+from scratch.  A scatter plot of both distributions is created,
 with values on the x-axis from $S1$ and values on the y-axis from $S2$, to
 display what collinearity looks like. *Covariance* along with the prerequisites
 that need to be met for it to be a suitable metric, is first explored as a
 metric to spot collinearity. The mathematical formula and a shortcut for
 calculating it are presented. The second metric is the *Pearson Correlation
-Coefficient*. It is described much like the *Covariance*, along with an
-description the possible values of the correlation coefficient $r$. The articles
+Coefficient*. It is described much like the *Covariance*, along with a
+description the possible values of the correlation coefficient $r$. The article
 concludes with an example of how the *Pearson Correlation Coefficient* can be
 used in a hypothesis test to determine, if $S1$ and $S2$ are at all correlated
 with each other.<br>
@@ -35,8 +35,8 @@ metrics work on a per-pair or independent variables basis and so can be
 illustrated by using two random variables S1 and S2 in the following.  
   
 There are several reasons, why having Multicollinearity among several
-independent variables can cause problems. Some of them are:  
-- The presence of Multicollinearity undermines the statistical significance of an independent variable.  
+independent variables can cause problems. One of them is:  
+- The presence of Multicollinearity undermines the statistical significance of an independent variable.
   
 Multiple linear regression models are often used for their easy to explain
 relationship between the independent variables and the dependent variable. One
@@ -209,5 +209,6 @@ The results show that the positive linear relationship between the random
 variables S1 and S2 was confirmed by $r$. The two metrics $r$ and $cov$ gave
 correct predictions in regard to the correlation.
 
-This marks the end of this educational article.
-
+This marks the end of this educational article. Thank you very much for reading
+it. Please feel free to link to this article or write a comment in the comments
+section below.
