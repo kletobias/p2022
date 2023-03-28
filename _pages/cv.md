@@ -10,8 +10,9 @@ cv_pdf: hyperparameter-optimization-bachelor-thesis-tobias-klein.pdf
 # CV Of Tobias Klein
 
 <div id="webaddress">
-<strong>Email:</strong> progress.unveiled@gmail.com<br>
+<strong>Email:</strong> <a href="mailto:progress.unveiled@gmail.com">progress.unveiled@gmail.com</a><br>
 <strong>Portfolio Website:</strong> <a href="https://deep-learning-mastery.com">https://deep-learning-mastery.com</a><br>
+<strong>CV:</strong> <a href="https://deep-learning-mastery.com/cv/">https://deep-learning-mastery.com/cv/</a><br>
 <strong>GitHub Profile:</strong> <a href="https://github.com/kletobias">https://github.com/kletobias</a>
 </div>
 
@@ -25,7 +26,7 @@ cv_pdf: hyperparameter-optimization-bachelor-thesis-tobias-klein.pdf
     <div class="no-math"><a href="#school">School</a></div>
     <div class="no-math"><a href="#higher-education">Higher Education</a></div>
     <div class="no-math"><a href="#bachelor-thesis">Bachelor Thesis</a></div>
-    <div class="no-math"><a href="#portfolio-articles">Portfolio Articles</a></div>
+    <div class="no-math"><a href="#list-of-portfolio-articles">List Of Portfolio Articles</a></div>
   </nav>
 </d-contents>
 
@@ -116,6 +117,7 @@ course.
 - Spanish: Elementary Proficiency
 
 <br>
+
 ## School
 
 `1993 - 1994` **Lincoln Elementary School**, Kampala, Uganda
@@ -139,6 +141,7 @@ course.
 
 
 <br>
+
 ## Higher Education
 
 `2009 - 2011` **Heinrich Heine University**, Düsseldorf<br>
@@ -226,7 +229,7 @@ respective model are pointed out.<br>
 <strong>[**Full Text (pdf)**]({% link assets/pdf/hyperparameter-optimization-bachelor-thesis-tobias-klein.pdf%})</strong><br><br>
 
 
-## Portfolio Articles
+## List Of Portfolio Articles
 
 Listed below are the portfolio articles published on my website, accompanied by
 descriptions and tags, which provide a concise description of their content in
