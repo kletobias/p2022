@@ -1,3 +1,13 @@
+---
+layout: distill
+title: 'From PDF Extraction to Patent Data Delivery'
+date: 2026-05-09
+description: 'Turning patent PDF extraction into analyst-ready delivery through structural invariants.'
+tags: ['patent-data', 'pdf', 'validation', 'data-engineering', 'uspto']
+category: 'data engineering'
+comments: true
+---
+
 title: |
 From PDF Extraction to Patent Data Delivery
 

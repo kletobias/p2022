@@ -1,3 +1,13 @@
+---
+layout: distill
+title: 'Patent Date Extraction for Portfolios Too Large to Manually Trust'
+date: 2026-05-09
+description: 'Validating filing-date extraction against PDF creation metadata at portfolio scale.'
+tags: ['patent-data', 'pdf', 'validation', 'data-engineering', 'uspto']
+category: 'data engineering'
+comments: true
+---
+
 title: |
 Patent Date Extraction for Portfolios Too Large to Manually Trust
 
