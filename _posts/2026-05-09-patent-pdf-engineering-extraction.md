@@ -1,6 +1,6 @@
 ---
 layout: distill
-title: 'From PDF Extraction to Patent Data Delivery'
+title: 'Engineering Patent Data Delivery with Structural Invariants'
 date: 2026-05-09
 description: 'Turning patent PDF extraction into analyst-ready delivery through structural invariants.'
 tags: ['patent-data', 'pdf', 'validation', 'data-engineering', 'uspto']
@@ -10,7 +10,7 @@ comments: true
 
 <br>
 
-# From PDF Extraction to Patent Data Delivery
+# Engineering Patent Data Delivery with Structural Invariants
 
 ## Batch-level invariants
 

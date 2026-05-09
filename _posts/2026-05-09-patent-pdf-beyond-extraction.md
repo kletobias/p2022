@@ -1,6 +1,6 @@
 ---
 layout: distill
-title: 'From PDF Extraction to Patent Data Delivery'
+title: 'Evidence-Driven Patent PDF Processing Before Extraction'
 date: 2026-05-09
 description: 'From PDF extraction to patent data delivery through strict, executable validation.'
 tags: ['patent-data', 'pdf', 'validation', 'data-engineering', 'uspto']
@@ -10,7 +10,7 @@ comments: true
 
 <br>
 
-# From PDF Extraction to Patent Data Delivery
+# Evidence-Driven Patent PDF Processing Before Extraction
 
 ## Evidence before conversion
 
