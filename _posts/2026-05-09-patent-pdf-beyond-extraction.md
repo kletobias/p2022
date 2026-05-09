@@ -8,10 +8,12 @@ category: 'data engineering'
 comments: true
 ---
 
-title: |
-From PDF Extraction to Patent Data Delivery
+<br>
 
-article: |
+# From PDF Extraction to Patent Data Delivery
+
+## Evidence before conversion
+
 Companies with large patent portfolios do not need another system that says it can extract text from PDFs.
 
 They need a system that turns difficult patent documents into reliable, analyst-ready data.
@@ -24,17 +26,21 @@ There are no fallbacks in this path. If the PDF cannot produce a valid page coun
 
 Page geometry is collected by iterating over the exact page-count range:
 
+```python
 page_sizes = [
     pdf_doc.get_page_size(i) for i in range(pdf_file_metadata["page_count"])
 ]
+```
 
 That line matters. The page count is not decorative metadata. It defines the page-size extraction range. If the page count were wrong for even one PDF, the geometry extraction would fail, under-collect, overrun, or produce a structure that could not be trusted. There is no fallback branch that guesses the missing geometry.
 
 Widths, heights, and indexes are derived directly from the collected page-size list:
 
+```python
 pdf_file_metadata["page_widths"] = [page_size[0] for page_size in page_sizes]
 pdf_file_metadata["page_heights"] = [page_size[1] for page_size in page_sizes]
 pdf_file_metadata["index"] = [*range(len(page_sizes))]
+```
 
 The index is not an independently invented field. It is tied to the page-size sequence produced from the parser-derived page count. That gives the pipeline a concrete pre-conversion structure: for each page, there must be a page index, a width, and a height.
 
@@ -42,15 +48,19 @@ This pre-conversion structure becomes a routing condition later. If conversion p
 
 This is deliberately unforgiving. The system does not compensate for missing pages, patch around mismatched counts, or allow a partially converted document into the analytical dataset. A page-count mismatch means the extraction failed.
 
+## Invariants and control signals
+
 This is why the later subject-field validation has weight.
 
 The page count used in the query is not a loose metadata value copied from an arbitrary field. It is the same parser-derived value that controls page-size extraction, page-index construction, conversion validation, corpus routing, and provenance tracking. It must already be correct for the document to proceed.
 
 The discovered invariant then compares that parser-derived page count to the value encoded in the PDF subject field:
 
+```text
 countif((page_count != main."substring"(subject, 2, 3)))  count_star()
 --------------------------------------------------------  ------------
 0                                                         7923
+```
 
 This is a row-level Boolean test. For every PDF, the pipeline compares the page count against the exact subject segment. countif counts every mismatch. The result is zero only if all 7,923 files pass.
 
@@ -60,14 +70,17 @@ That is not a casual pattern. It is a structural invariant.
 
 A second invariant proves the USPTO title pattern:
 
+```text
 countif((((len(title) - 2) - len(regexp_extract(title, '[0]{4,6}'))) = 18))
 ---------------------------------------------------------------------------
 7923
+```
 
 The rule is exact: remove the fixed US prefix, remove the zero-padding block defined as [0]{4,6}, and the remaining identifier must be 18 characters. Across the full batch, it is.
 
 A third control signal comes from the PDF creation timestamp. This value is captured from raw PDF metadata before OCR, before text conversion, and before field extraction:
 
+```text
 SELECT max(CAST(substring(creationdate,3) AS BIGINT)) FROM file;
 max(CAST(main."substring"(creationdate, 3) AS BIGINT))
 ------------------------------------------------------
@@ -76,14 +89,19 @@ SELECT min(CAST(substring(creationdate,3) AS BIGINT)) FROM file;
 min(CAST(main."substring"(creationdate, 3) AS BIGINT))
 ------------------------------------------------------
 20260309165515
+```
 
 The substring(creationdate,3) is deliberate. The PDF date prefix is fixed, so the ordered timestamp begins at the third position. No regex is used because the deterministic operation is simpler, faster, and more suitable for scale.
 
 That metadata timestamp becomes an independent boundary for later extraction. After the PDF is converted and a filing-date candidate is extracted from the conversion output, the candidate must satisfy the file-level chronology:
 
+```text
 filing_date_candidate_from_conversion_output <= pdf_creation_timestamp_from_metadata
+```
 
 If it does not, the extraction is invalid. Not low-confidence. Not queued for review. Invalid.
+
+## From extraction to delivery
 
 This is why the approach is different from standard OCR, PDF conversion, or generic document AI.
 
@@ -101,5 +119,4 @@ This is the standard that makes the system suitable for client infrastructure. T
 
 The value is not that the system can read a patent PDF. Many tools can produce converted text. The value is that the system can determine which extracted patent facts are structurally valid, connect them to cleaner sources such as XML and API records, reject impossible values, route failed conversions correctly, preserve provenance, and deliver data analysts can use without re-checking every document.
 
-tagline: |
 We do not stop at extraction. We deliver patent data that has survived the document’s own evidence.

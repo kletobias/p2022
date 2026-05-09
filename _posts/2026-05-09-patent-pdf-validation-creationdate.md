@@ -8,10 +8,12 @@ category: 'data engineering'
 comments: true
 ---
 
-title: |
-Patent Date Extraction for Portfolios Too Large to Manually Trust
+<br>
 
-article: |
+# Patent Date Extraction for Portfolios Too Large to Manually Trust
+
+## Why extraction alone is not enough
+
 Companies with tens of thousands of patent PDFs do not need another way to convert pages into text. They need extracted patent data that analysts can use without manually re-checking the document behind every field.
 
 That is where ordinary PDF extraction stops being enough.
@@ -28,6 +30,9 @@ Later, after the PDF has been converted and a filing-date candidate has been ext
 
 The metadata value is stored with the PDF date prefix, so the pipeline takes the substring from the third position onward. That removes the fixed D: prefix and preserves the ordered timestamp. No regex is used here because no regex is needed. The format is known, the operation is cheaper, and the rule is intended to run at portfolio scale.
 
+## Creation timestamp as boundary
+
+```text
 SELECT max(CAST(substring(creationdate,3) AS BIGINT)) FROM file;
 max(CAST(main."substring"(creationdate, 3) AS BIGINT))
 ------------------------------------------------------
@@ -36,14 +41,19 @@ SELECT min(CAST(substring(creationdate,3) AS BIGINT)) FROM file;
 min(CAST(main."substring"(creationdate, 3) AS BIGINT))
 ------------------------------------------------------
 20260309165515
+```
 
 In this USPTO grant batch of 7,923 PDFs, every file has a valid creation timestamp. The observed range is 2026-03-09 16:55:15 to 2026-03-19 17:18:46.
 
 The validation rule is absolute:
 
+```text
 filing_date_candidate_from_conversion_output <= pdf_creation_timestamp_from_metadata
+```
 
 If a filing-date candidate extracted after conversion violates that chronology, the value is not accepted. The feature is not considered production-ready until this invariant holds across the intended document class.
+
+## Portfolio-scale validation standard
 
 This is the practical difference for patent-heavy companies.
 
@@ -57,5 +67,4 @@ At portfolio scale, that distinction matters. Tens of thousands of patent PDFs m
 
 The result is not another OCR layer. It is an engineering layer that turns converted patent PDFs into controlled, linked, analyst-ready data.
 
-tagline: |
 The PDF metadata is captured before conversion. The extracted field is trusted only after it survives that independent check.
