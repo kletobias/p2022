@@ -26,11 +26,9 @@ author_profile:
   description: "I specialize in deterministic corpus-construction systems for high-volume technical documents. My current focus is private patent intelligence infrastructure: BLAKE3 content identity, UUID-based ingest isolation, DuckDB staging, page/XML/PDF alignment, fixed-schema ClickHouse tables, Parquet work packages, and Python-ready analytical workflows. The result is an owned data layer that lets enterprise teams search, join, verify, package, enrich, and operationalize patent data at scale."
 
 social-links:
-  twitter: "https://www.kaggle.com/kletobias"
+  linkedin: "https://www.linkedin.com/in/deep-learning-mastery/"
   github: "https://github.com/kletobias"
   youtube: "https://www.youtube.com/@deep-learning-mastery"
-  linkedin: "https://www.linkedin.com/in/deep-learning-mastery/"
-
 ---
 
 <br>
