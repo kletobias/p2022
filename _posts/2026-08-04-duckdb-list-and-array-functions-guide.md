@@ -82,7 +82,6 @@
 
 ```sql
 -- function_name: array_extract
--- source_file_abs_path: /Users/tobias/.local/chats/sql/duckdb/duckdb-web/docs/current/sql/functions/list.md
 -- signature: array_extract(list, index)
 
 -- Example usage
@@ -117,7 +116,6 @@ ORDER BY requested_index;
 
 ```sql
 -- function_name: array_pop_back
--- source_file_abs_path: /Users/tobias/.local/chats/sql/duckdb/duckdb-web/docs/current/sql/functions/list.md
 -- signature: array_pop_back(list)
 
 -- Example usage
@@ -152,7 +150,6 @@ ORDER BY row_id;
 
 ```sql
 -- function_name: array_pop_front
--- source_file_abs_path: /Users/tobias/.local/chats/sql/duckdb/duckdb-web/docs/current/sql/functions/list.md
 -- signature: array_pop_front(list)
 
 -- Example usage
@@ -187,7 +184,6 @@ ORDER BY row_id;
 
 ```sql
 -- function_name: array_push_front
--- source_file_abs_path: /Users/tobias/.local/chats/sql/duckdb/duckdb-web/docs/current/sql/functions/list.md
 -- signature: array_push_front(list, element)
 
 -- Example usage
@@ -223,7 +219,6 @@ ORDER BY row_id;
 
 ```sql
 -- function_name: array_to_string
--- source_file_abs_path: /Users/tobias/.local/chats/sql/duckdb/duckdb-web/docs/current/sql/functions/list.md
 -- signature: array_to_string(list, delimiter)
 
 -- Example usage
@@ -258,7 +253,6 @@ ORDER BY row_id;
 
 ```sql
 -- function_name: concat
--- source_file_abs_path: /Users/tobias/.local/chats/sql/duckdb/duckdb-web/docs/current/sql/functions/list.md
 -- signature: concat(value, ...)
 
 -- Example usage
@@ -294,7 +288,6 @@ ORDER BY row_id;
 
 ```sql
 -- function_name: contains
--- source_file_abs_path: /Users/tobias/.local/chats/sql/duckdb/duckdb-web/docs/current/sql/functions/list.md
 -- signature: contains(list, element)
 
 -- Example usage
@@ -330,7 +323,6 @@ ORDER BY row_id;
 
 ```sql
 -- function_name: flatten
--- source_file_abs_path: /Users/tobias/.local/chats/sql/duckdb/duckdb-web/docs/current/sql/functions/list.md
 -- signature: flatten(nested_list)
 
 -- Example usage
@@ -365,7 +357,6 @@ ORDER BY row_id;
 
 ```sql
 -- function_name: length
--- source_file_abs_path: /Users/tobias/.local/chats/sql/duckdb/duckdb-web/docs/current/sql/functions/list.md
 -- signature: length(list)
 
 -- Example usage
@@ -400,7 +391,6 @@ ORDER BY row_id;
 
 ```sql
 -- function_name: list_aggregate
--- source_file_abs_path: /Users/tobias/.local/chats/sql/duckdb/duckdb-web/docs/current/sql/functions/list.md
 -- signature: list_aggregate(list, function_name, ...)
 
 -- Example usage
@@ -435,7 +425,6 @@ ORDER BY row_id;
 
 ```sql
 -- function_name: list_any_value
--- source_file_abs_path: /Users/tobias/.local/chats/sql/duckdb/duckdb-web/docs/current/sql/functions/list.md
 -- signature: list_any_value(list)
 
 -- Example usage
@@ -470,7 +459,6 @@ ORDER BY row_id;
 
 ```sql
 -- function_name: list_append
--- source_file_abs_path: /Users/tobias/.local/chats/sql/duckdb/duckdb-web/docs/current/sql/functions/list.md
 -- signature: list_append(list, element)
 
 -- Example usage
@@ -506,7 +494,6 @@ ORDER BY row_id;
 
 ```sql
 -- function_name: list_approx_count_distinct
--- source_file_abs_path: /Users/tobias/.local/chats/sql/duckdb/duckdb-web/docs/current/sql/functions/list.md
 -- signature: list_approx_count_distinct(list)
 
 -- Example usage
@@ -541,7 +528,6 @@ ORDER BY row_id;
 
 ```sql
 -- function_name: list_avg
--- source_file_abs_path: /Users/tobias/.local/chats/sql/duckdb/duckdb-web/docs/current/sql/functions/list.md
 -- signature: list_avg(list)
 
 -- Example usage
@@ -576,7 +562,6 @@ ORDER BY row_id;
 
 ```sql
 -- function_name: list_bit_and
--- source_file_abs_path: /Users/tobias/.local/chats/sql/duckdb/duckdb-web/docs/current/sql/functions/list.md
 -- signature: list_bit_and(list)
 
 -- Example usage
@@ -611,7 +596,6 @@ ORDER BY row_id;
 
 ```sql
 -- function_name: list_bit_or
--- source_file_abs_path: /Users/tobias/.local/chats/sql/duckdb/duckdb-web/docs/current/sql/functions/list.md
 -- signature: list_bit_or(list)
 
 -- Example usage
@@ -646,7 +630,6 @@ ORDER BY row_id;
 
 ```sql
 -- function_name: list_bit_xor
--- source_file_abs_path: /Users/tobias/.local/chats/sql/duckdb/duckdb-web/docs/current/sql/functions/list.md
 -- signature: list_bit_xor(list)
 
 -- Example usage
@@ -681,7 +664,6 @@ ORDER BY row_id;
 
 ```sql
 -- function_name: list_bool_and
--- source_file_abs_path: /Users/tobias/.local/chats/sql/duckdb/duckdb-web/docs/current/sql/functions/list.md
 -- signature: list_bool_and(list)
 
 -- Example usage
@@ -716,7 +698,6 @@ ORDER BY row_id;
 
 ```sql
 -- function_name: list_bool_or
--- source_file_abs_path: /Users/tobias/.local/chats/sql/duckdb/duckdb-web/docs/current/sql/functions/list.md
 -- signature: list_bool_or(list)
 
 -- Example usage
@@ -751,7 +732,6 @@ ORDER BY row_id;
 
 ```sql
 -- function_name: list_concat
--- source_file_abs_path: /Users/tobias/.local/chats/sql/duckdb/duckdb-web/docs/current/sql/functions/list.md
 -- signature: list_concat(list_1, ..., list_n)
 
 -- Example usage
@@ -787,7 +767,6 @@ ORDER BY row_id;
 
 ```sql
 -- function_name: list_contains
--- source_file_abs_path: /Users/tobias/.local/chats/sql/duckdb/duckdb-web/docs/current/sql/functions/list.md
 -- signature: list_contains(list, element)
 
 -- Example usage
@@ -823,7 +802,6 @@ ORDER BY row_id;
 
 ```sql
 -- function_name: list_cosine_distance
--- source_file_abs_path: /Users/tobias/.local/chats/sql/duckdb/duckdb-web/docs/current/sql/functions/list.md
 -- signature: list_cosine_distance(list1, list2)
 
 -- Example usage
@@ -859,7 +837,6 @@ ORDER BY row_id;
 
 ```sql
 -- function_name: list_cosine_similarity
--- source_file_abs_path: /Users/tobias/.local/chats/sql/duckdb/duckdb-web/docs/current/sql/functions/list.md
 -- signature: list_cosine_similarity(list1, list2)
 
 -- Example usage
@@ -895,7 +872,6 @@ ORDER BY row_id;
 
 ```sql
 -- function_name: list_count
--- source_file_abs_path: /Users/tobias/.local/chats/sql/duckdb/duckdb-web/docs/current/sql/functions/list.md
 -- signature: list_count(list)
 
 -- Example usage
@@ -930,7 +906,6 @@ ORDER BY row_id;
 
 ```sql
 -- function_name: list_distance
--- source_file_abs_path: /Users/tobias/.local/chats/sql/duckdb/duckdb-web/docs/current/sql/functions/list.md
 -- signature: list_distance(list1, list2)
 
 -- Example usage
@@ -966,7 +941,6 @@ ORDER BY row_id;
 
 ```sql
 -- function_name: list_distinct
--- source_file_abs_path: /Users/tobias/.local/chats/sql/duckdb/duckdb-web/docs/current/sql/functions/list.md
 -- signature: list_distinct(list)
 
 -- Example usage
@@ -1001,7 +975,6 @@ ORDER BY row_id;
 
 ```sql
 -- function_name: list_entropy
--- source_file_abs_path: /Users/tobias/.local/chats/sql/duckdb/duckdb-web/docs/current/sql/functions/list.md
 -- signature: list_entropy(list)
 
 -- Example usage
@@ -1036,7 +1009,6 @@ ORDER BY row_id;
 
 ```sql
 -- function_name: list_extract
--- source_file_abs_path: /Users/tobias/.local/chats/sql/duckdb/duckdb-web/docs/current/sql/functions/list.md
 -- signature: list_extract(list, index)
 
 -- Example usage
@@ -1072,7 +1044,6 @@ ORDER BY row_id;
 
 ```sql
 -- function_name: list_filter
--- source_file_abs_path: /Users/tobias/.local/chats/sql/duckdb/duckdb-web/docs/current/sql/functions/list.md
 -- signature: list_filter(list, lambda(x))
 
 -- Example usage
@@ -1107,7 +1078,6 @@ ORDER BY row_id;
 
 ```sql
 -- function_name: list_first
--- source_file_abs_path: /Users/tobias/.local/chats/sql/duckdb/duckdb-web/docs/current/sql/functions/list.md
 -- signature: list_first(list)
 
 -- Example usage
@@ -1142,7 +1112,6 @@ ORDER BY row_id;
 
 ```sql
 -- function_name: list_grade_up
--- source_file_abs_path: /Users/tobias/.local/chats/sql/duckdb/duckdb-web/docs/current/sql/functions/list.md
 -- signature: list_grade_up(list[, col1][, col2])
 
 -- Example usage
@@ -1177,7 +1146,6 @@ ORDER BY row_id;
 
 ```sql
 -- function_name: list_has_all
--- source_file_abs_path: /Users/tobias/.local/chats/sql/duckdb/duckdb-web/docs/current/sql/functions/list.md
 -- signature: list_has_all(list1, list2)
 
 -- Example usage
@@ -1213,7 +1181,6 @@ ORDER BY row_id;
 
 ```sql
 -- function_name: list_has_any
--- source_file_abs_path: /Users/tobias/.local/chats/sql/duckdb/duckdb-web/docs/current/sql/functions/list.md
 -- signature: list_has_any(list1, list2)
 
 -- Example usage
@@ -1249,7 +1216,6 @@ ORDER BY row_id;
 
 ```sql
 -- function_name: list_histogram
--- source_file_abs_path: /Users/tobias/.local/chats/sql/duckdb/duckdb-web/docs/current/sql/functions/list.md
 -- signature: list_histogram(list)
 
 -- Example usage
@@ -1284,7 +1250,6 @@ ORDER BY row_id;
 
 ```sql
 -- function_name: list_inner_product
--- source_file_abs_path: /Users/tobias/.local/chats/sql/duckdb/duckdb-web/docs/current/sql/functions/list.md
 -- signature: list_inner_product(list1, list2)
 
 -- Example usage
@@ -1320,7 +1285,6 @@ ORDER BY row_id;
 
 ```sql
 -- function_name: list_intersect
--- source_file_abs_path: /Users/tobias/.local/chats/sql/duckdb/duckdb-web/docs/current/sql/functions/list.md
 -- signature: list_intersect(list1, list2)
 
 -- Example usage
@@ -1356,7 +1320,6 @@ ORDER BY row_id;
 
 ```sql
 -- function_name: list_kurtosis
--- source_file_abs_path: /Users/tobias/.local/chats/sql/duckdb/duckdb-web/docs/current/sql/functions/list.md
 -- signature: list_kurtosis(list)
 
 -- Example usage
@@ -1391,7 +1354,6 @@ ORDER BY row_id;
 
 ```sql
 -- function_name: list_kurtosis_pop
--- source_file_abs_path: /Users/tobias/.local/chats/sql/duckdb/duckdb-web/docs/current/sql/functions/list.md
 -- signature: list_kurtosis_pop(list)
 
 -- Example usage
@@ -1426,7 +1388,6 @@ ORDER BY row_id;
 
 ```sql
 -- function_name: list_last
--- source_file_abs_path: /Users/tobias/.local/chats/sql/duckdb/duckdb-web/docs/current/sql/functions/list.md
 -- signature: list_last(list)
 
 -- Example usage
@@ -1461,7 +1422,6 @@ ORDER BY row_id;
 
 ```sql
 -- function_name: list_mad
--- source_file_abs_path: /Users/tobias/.local/chats/sql/duckdb/duckdb-web/docs/current/sql/functions/list.md
 -- signature: list_mad(list)
 
 -- Example usage
@@ -1496,7 +1456,6 @@ ORDER BY row_id;
 
 ```sql
 -- function_name: list_max
--- source_file_abs_path: /Users/tobias/.local/chats/sql/duckdb/duckdb-web/docs/current/sql/functions/list.md
 -- signature: list_max(list)
 
 -- Example usage
@@ -1531,7 +1490,6 @@ ORDER BY row_id;
 
 ```sql
 -- function_name: list_median
--- source_file_abs_path: /Users/tobias/.local/chats/sql/duckdb/duckdb-web/docs/current/sql/functions/list.md
 -- signature: list_median(list)
 
 -- Example usage
@@ -1566,7 +1524,6 @@ ORDER BY row_id;
 
 ```sql
 -- function_name: list_min
--- source_file_abs_path: /Users/tobias/.local/chats/sql/duckdb/duckdb-web/docs/current/sql/functions/list.md
 -- signature: list_min(list)
 
 -- Example usage
@@ -1601,7 +1558,6 @@ ORDER BY row_id;
 
 ```sql
 -- function_name: list_mode
--- source_file_abs_path: /Users/tobias/.local/chats/sql/duckdb/duckdb-web/docs/current/sql/functions/list.md
 -- signature: list_mode(list)
 
 -- Example usage
@@ -1636,7 +1592,6 @@ ORDER BY row_id;
 
 ```sql
 -- function_name: list_negative_inner_product
--- source_file_abs_path: /Users/tobias/.local/chats/sql/duckdb/duckdb-web/docs/current/sql/functions/list.md
 -- signature: list_negative_inner_product(list1, list2)
 
 -- Example usage
@@ -1672,7 +1627,6 @@ ORDER BY row_id;
 
 ```sql
 -- function_name: list_position
--- source_file_abs_path: /Users/tobias/.local/chats/sql/duckdb/duckdb-web/docs/current/sql/functions/list.md
 -- signature: list_position(list, element)
 
 -- Example usage
@@ -1708,7 +1662,6 @@ ORDER BY row_id;
 
 ```sql
 -- function_name: list_prepend
--- source_file_abs_path: /Users/tobias/.local/chats/sql/duckdb/duckdb-web/docs/current/sql/functions/list.md
 -- signature: list_prepend(element, list)
 
 -- Example usage
@@ -1744,7 +1697,6 @@ ORDER BY row_id;
 
 ```sql
 -- function_name: list_product
--- source_file_abs_path: /Users/tobias/.local/chats/sql/duckdb/duckdb-web/docs/current/sql/functions/list.md
 -- signature: list_product(list)
 
 -- Example usage
@@ -1779,7 +1731,6 @@ ORDER BY row_id;
 
 ```sql
 -- function_name: list_reduce
--- source_file_abs_path: /Users/tobias/.local/chats/sql/duckdb/duckdb-web/docs/current/sql/functions/list.md
 -- signature: list_reduce(list, lambda(x,y)[, initial_value])
 
 -- Example usage
@@ -1817,7 +1768,6 @@ ORDER BY row_id;
 
 ```sql
 -- function_name: list_resize
--- source_file_abs_path: /Users/tobias/.local/chats/sql/duckdb/duckdb-web/docs/current/sql/functions/list.md
 -- signature: list_resize(list, size[[, value]])
 
 -- Example usage
@@ -1854,7 +1804,6 @@ ORDER BY row_id;
 
 ```sql
 -- function_name: list_reverse
--- source_file_abs_path: /Users/tobias/.local/chats/sql/duckdb/duckdb-web/docs/current/sql/functions/list.md
 -- signature: list_reverse(list)
 
 -- Example usage
@@ -1889,7 +1838,6 @@ ORDER BY row_id;
 
 ```sql
 -- function_name: list_reverse_sort
--- source_file_abs_path: /Users/tobias/.local/chats/sql/duckdb/duckdb-web/docs/current/sql/functions/list.md
 -- signature: list_reverse_sort(list[, col1])
 
 -- Example usage
@@ -1924,7 +1872,6 @@ ORDER BY row_id;
 
 ```sql
 -- function_name: list_select
--- source_file_abs_path: /Users/tobias/.local/chats/sql/duckdb/duckdb-web/docs/current/sql/functions/list.md
 -- signature: list_select(value_list, index_list)
 
 -- Example usage
@@ -1960,7 +1907,6 @@ ORDER BY row_id;
 
 ```sql
 -- function_name: list_sem
--- source_file_abs_path: /Users/tobias/.local/chats/sql/duckdb/duckdb-web/docs/current/sql/functions/list.md
 -- signature: list_sem(list)
 
 -- Example usage
@@ -1995,7 +1941,6 @@ ORDER BY row_id;
 
 ```sql
 -- function_name: list_skewness
--- source_file_abs_path: /Users/tobias/.local/chats/sql/duckdb/duckdb-web/docs/current/sql/functions/list.md
 -- signature: list_skewness(list)
 
 -- Example usage
@@ -2030,7 +1975,6 @@ ORDER BY row_id;
 
 ```sql
 -- function_name: list_slice
--- source_file_abs_path: /Users/tobias/.local/chats/sql/duckdb/duckdb-web/docs/current/sql/functions/list.md
 -- signature: list_slice(list, begin, end)
 
 -- Example usage
@@ -2067,7 +2011,6 @@ ORDER BY row_id;
 
 ```sql
 -- function_name: list_slice
--- source_file_abs_path: /Users/tobias/.local/chats/sql/duckdb/duckdb-web/docs/current/sql/functions/list.md
 -- signature: list_slice(list, begin, end, step)
 
 -- Example usage
@@ -2105,7 +2048,6 @@ ORDER BY row_id;
 
 ```sql
 -- function_name: list_sort
--- source_file_abs_path: /Users/tobias/.local/chats/sql/duckdb/duckdb-web/docs/current/sql/functions/list.md
 -- signature: list_sort(list[, col1][, col2])
 
 -- Example usage
@@ -2140,7 +2082,6 @@ ORDER BY row_id;
 
 ```sql
 -- function_name: list_stddev_pop
--- source_file_abs_path: /Users/tobias/.local/chats/sql/duckdb/duckdb-web/docs/current/sql/functions/list.md
 -- signature: list_stddev_pop(list)
 
 -- Example usage
@@ -2175,7 +2116,6 @@ ORDER BY row_id;
 
 ```sql
 -- function_name: list_stddev_samp
--- source_file_abs_path: /Users/tobias/.local/chats/sql/duckdb/duckdb-web/docs/current/sql/functions/list.md
 -- signature: list_stddev_samp(list)
 
 -- Example usage
@@ -2210,7 +2150,6 @@ ORDER BY row_id;
 
 ```sql
 -- function_name: list_string_agg
--- source_file_abs_path: /Users/tobias/.local/chats/sql/duckdb/duckdb-web/docs/current/sql/functions/list.md
 -- signature: list_string_agg(list)
 
 -- Example usage
@@ -2245,7 +2184,6 @@ ORDER BY row_id;
 
 ```sql
 -- function_name: list_sum
--- source_file_abs_path: /Users/tobias/.local/chats/sql/duckdb/duckdb-web/docs/current/sql/functions/list.md
 -- signature: list_sum(list)
 
 -- Example usage
@@ -2280,7 +2218,6 @@ ORDER BY row_id;
 
 ```sql
 -- function_name: list_transform
--- source_file_abs_path: /Users/tobias/.local/chats/sql/duckdb/duckdb-web/docs/current/sql/functions/list.md
 -- signature: list_transform(list, lambda(x))
 
 -- Example usage
@@ -2315,7 +2252,6 @@ ORDER BY row_id;
 
 ```sql
 -- function_name: list_unique
--- source_file_abs_path: /Users/tobias/.local/chats/sql/duckdb/duckdb-web/docs/current/sql/functions/list.md
 -- signature: list_unique(list)
 
 -- Example usage
@@ -2350,7 +2286,6 @@ ORDER BY row_id;
 
 ```sql
 -- function_name: list_var_pop
--- source_file_abs_path: /Users/tobias/.local/chats/sql/duckdb/duckdb-web/docs/current/sql/functions/list.md
 -- signature: list_var_pop(list)
 
 -- Example usage
@@ -2385,7 +2320,6 @@ ORDER BY row_id;
 
 ```sql
 -- function_name: list_var_samp
--- source_file_abs_path: /Users/tobias/.local/chats/sql/duckdb/duckdb-web/docs/current/sql/functions/list.md
 -- signature: list_var_samp(list)
 
 -- Example usage
@@ -2420,7 +2354,6 @@ ORDER BY row_id;
 
 ```sql
 -- function_name: list_where
--- source_file_abs_path: /Users/tobias/.local/chats/sql/duckdb/duckdb-web/docs/current/sql/functions/list.md
 -- signature: list_where(value_list, mask_list)
 
 -- Example usage
@@ -2456,7 +2389,6 @@ ORDER BY row_id;
 
 ```sql
 -- function_name: list_zip
--- source_file_abs_path: /Users/tobias/.local/chats/sql/duckdb/duckdb-web/docs/current/sql/functions/list.md
 -- signature: list_zip(list_1, ..., list_n[, truncate])
 
 -- Example usage
@@ -2492,7 +2424,6 @@ ORDER BY row_id;
 
 ```sql
 -- function_name: repeat
--- source_file_abs_path: /Users/tobias/.local/chats/sql/duckdb/duckdb-web/docs/current/sql/functions/list.md
 -- signature: repeat(list, count)
 
 -- Example usage
@@ -2528,7 +2459,6 @@ ORDER BY row_id;
 
 ```sql
 -- function_name: unnest
--- source_file_abs_path: /Users/tobias/.local/chats/sql/duckdb/duckdb-web/docs/current/sql/functions/list.md
 -- signature: unnest(list)
 
 -- Example usage
@@ -2569,7 +2499,6 @@ ORDER BY row_id, unnested_value;
 
 ```sql
 -- function_name: regexp_extract
--- source_file_abs_path: /Users/tobias/.local/chats/sql/duckdb/duckdb-web/docs/current/sql/functions/regular_expressions.md
 -- signature: regexp_extract(string, pattern, name_list[, options])
 
 -- Example usage
@@ -2611,3 +2540,4 @@ ORDER BY row_id;
 -- 2       {'year': 2025, 'month': 08, 'day': 19}
 -- 3       {'kind': duckdb, 'major': 1, 'minor': 4, 'patch': 2}
 ```
+
