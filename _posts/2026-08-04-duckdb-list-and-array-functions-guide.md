@@ -1,4 +1,30 @@
-# Table of Contents
+---
+layout: distill
+title: 'DuckDB List and Array Functions: 71 SQL Examples'
+date: 2026-08-04
+description: 'A practical DuckDB reference with 71 list and array function signatures, runnable SQL examples, and expected query results.'
+tags: ['duckdb', 'sql', 'list-functions', 'array-functions', 'data-engineering']
+category: 'data engineering'
+comments: true
+---
+
+DuckDB list functions and array functions let you extract, transform, aggregate, compare, sort, and reshape nested values directly in SQL. This reference covers 71 functions with their signatures, runnable queries, and expected results.
+
+Use the quick reference to choose a function by task, then jump to its complete SQL example in the table of contents.
+
+## DuckDB list and array functions quick reference
+
+| Task | Functions |
+| --- | --- |
+| Extract values | [`array_extract`](#array_extract), [`list_extract`](#list_extract), [`list_first`](#list_first), [`list_last`](#list_last) |
+| Add or combine values | [`list_append`](#list_append), [`list_prepend`](#list_prepend), [`list_concat`](#list_concat), [`concat`](#concat) |
+| Filter or transform values | [`list_filter`](#list_filter), [`list_transform`](#list_transform), [`list_where`](#list_where) |
+| Aggregate values | [`list_aggregate`](#list_aggregate), [`list_sum`](#list_sum), [`list_avg`](#list_avg), [`list_count`](#list_count) |
+| Sort or select values | [`list_sort`](#list_sort), [`list_reverse_sort`](#list_reverse_sort), [`list_grade_up`](#list_grade_up), [`list_select`](#list_select) |
+| Compare vectors | [`list_cosine_similarity`](#list_cosine_similarity), [`list_cosine_distance`](#list_cosine_distance), [`list_distance`](#list_distance), [`list_inner_product`](#list_inner_product) |
+| Reshape nested data | [`flatten`](#flatten), [`list_zip`](#list_zip), [`unnest`](#unnest) |
+
+## Table of contents
 
 1. [array_extract](#array_extract)
 2. [array_pop_back](#array_pop_back)
@@ -2541,3 +2567,28 @@ ORDER BY row_id;
 -- 3       {'kind': duckdb, 'major': 1, 'minor': 4, 'patch': 2}
 ```
 
+## DuckDB list and array functions FAQ
+
+### How do I extract an item from a DuckDB list or array?
+
+Use [`array_extract`](#array_extract) or [`list_extract`](#list_extract) with the collection and its index. DuckDB list indexes begin at 1, so index `1` returns the first item in the examples.
+
+### How do I filter a DuckDB list?
+
+Use [`list_filter`](#list_filter) with a lambda expression to keep values that satisfy a condition. Use [`list_where`](#list_where) when you already have a Boolean mask that identifies the values to keep.
+
+### How do I transform every value in a DuckDB list?
+
+Use [`list_transform`](#list_transform) with a lambda expression. DuckDB applies the expression to every list element and returns the transformed list.
+
+### How do I aggregate a DuckDB list into one value?
+
+Use [`list_aggregate`](#list_aggregate) with an aggregate function name, or choose a dedicated helper such as [`list_sum`](#list_sum), [`list_avg`](#list_avg), [`list_min`](#list_min), or [`list_max`](#list_max).
+
+### How do I turn a DuckDB list into rows?
+
+Use [`unnest`](#unnest) to emit each list element as an output row. The example above preserves the source row identifier alongside every unnested value.
+
+## Continue learning DuckDB
+
+Explore date and time representation in [Timestamp 101: Unit and Precision Are Different]({% post_url 2026-04-09-duckdb_timestamps %}).
